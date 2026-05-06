@@ -1,0 +1,340 @@
+/* Header */
+.top_bg{
+  background: #852201;
+}
+
+
+.logo img{
+	width:100%;
+}
+
+.header_top{
+	padding:2em 0;
+}
+
+.top_left{
+	float: right;
+	color:#fff;
+}
+
+.top_right{
+	float:left;
+	color: #ffffff;
+}
+
+.top_right ul,.top_left ul{
+	padding:0;
+	list-style:none;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.top_left ul li.top_link{
+	margin-right:10px;
+}
+
+.top_right ul li,.top_left ul li{
+	display: inline-block;		
+}
+
+.top_right ul li:last-child{
+	margin-right: 0;
+}
+
+.top_right ul li a{
+	text-align:center;
+	padding: 0px 4px;
+	text-transform:uppercase;
+	font-size:12px;
+	display:block;
+	color:#ffffff;
+	transition: all 0.3s ease-in-out;
+}
+
+.top_left ul li{
+	font-size:13px;
+}
+
+.top_left ul li a{
+	text-align:center;
+	padding: 0px 4px;
+	font-size:13px;
+	color:#ffffff;
+	transition: all 0.3s ease-in-out;
+}
+
+.top_right ul li a:hover,
+.top_left ul li a:hover{
+	color:#333;
+	text-decoration: none;
+}
+
+.cartHeaders{
+	width:100%;
+	float:left;
+}
+
+.cartHeaders div{
+	float:left;
+	margin: 5px 20px 5px 20px ;
+}
+
+.glyphicon-shopping-cart:before {
+  margin-left: 5px;
+  font-size:1.2em;
+}
+
+.header5 {
+  min-height: 89px;
+}
+
+.header-bottom {
+  padding: 2.3em 0;
+}
+
+.logo{
+	float:left;
+}
+
+.top-nav{
+	margin-top:0;
+	width:63%;
+	margin:1% auto 0;
+	display:block;
+	float:left;
+}
+
+.memenu{
+margin:0;
+padding:0;
+width:100%;
+list-style:none;
+display:inline-block;
+position:relative;
+font-family:Calibri,Arial;
+font-size:15px
+}
+
+.memenu li{
+display:inline-block;
+text-align:left;
+}
+
+ul.memenu.skyblue{
+text-align:center;
+}
+
+.memenu>li>a{
+font-family:"Figtree-Semibold";
+float:left;
+padding:5px 25px 5px 25px;
+color:#caccce;
+font-weight:600;
+text-decoration:none;
+text-transform:uppercase;
+transition:color .4s ease-in-out;
+}
+
+.memenu>li>.mepanel{
+position:absolute;
+display:none;
+background:#fff;
+width:80%;
+top:47px;
+left:10.7%;
+z-index:99;
+padding:20px 30px 20px;
+border:solid 1px #ccc;
+box-sizing:border-box;
+}
+
+.me-one ul{
+padding:0;
+}
+
+.me-one ul li{
+list-style:none;
+margin:0 0 10px 0;
+text-align:left !important;
+display:block;
+}
+
+.me-one ul li a{
+color:#181b2a;
+font-size:15px;
+font-weight:600;
+}
+
+.me-one ul li a:hover{
+text-decoration:none;
+color:#ff5d56;
+}
+
+.me-one h4{
+color:#00a0dc;
+font-size:1.3em;
+font-weight:600;
+text-align:left;
+}
+
+.memenu .mepanel ul{
+margin:0;
+padding:0;
+margin-top:15px;
+}
+
+.mepanel .row{
+width:100%;
+margin-top:15px;
+}
+
+.mepanel .row:first-child{
+margin-top:0;
+}
+
+.mepanel .row .col1,
+.mepanel .row .col2,
+.mepanel .row .col3,
+.mepanel .row .col4,
+.mepanel .row .col5,
+.mepanel .row .col6{
+display:block;
+width:100%;
+min-height:20px;
+float:left;
+margin-left:2.127%;
+box-sizing:border-box;
+}
+
+.mepanel .row [class*="col"]:first-child{
+margin-left:0;
+}
+
+.mepanel .row .col1{
+width:31.91%;
+}
+
+.mepanel .row .col2{
+width:31.91%;
+}
+
+.mepanel .row .col3{
+width:48.93%;
+}
+
+.mepanel .row .col4{
+width:65.95%;
+}
+
+.mepanel .row .col5{
+width:82.97%;
+}
+
+.mepanel .row .col6{
+width:100%;
+}
+
+.skyblue li>a,
+.skyblue>li.showhide span{
+color:#010810;
+}
+
+.skyblue>li:hover>a,
+.skyblue>li.active>a{
+color:#e00909;
+}
+
+
+@media (max-width:1280px){
+.memenu>li>a{
+padding:0px 25px 0px 25px;
+}
+}
+
+@media (max-width:991px){
+.memenu>li>a{
+padding:0px 9px 0px 9px;
+}
+}
+
+@media(max-width:768px){
+
+.memenu>li{
+display:block;
+width:100%;
+box-sizing:border-box;
+text-align:center;
+}
+
+.memenu>li>a{
+padding:15px 25px;
+}
+
+.memenu a{
+width:100%;
+box-sizing:border-box;
+}
+
+}
+
+
+/* footer */
+
+/*--shoping--*/
+.shoping{
+  background: #fff3dd;
+  padding: 4em 0;
+}
+
+/*--footer--*/
+.footer{
+	padding:3em 0 2em;
+	background-color: #852201;
+}
+
+.ftr-grid h4 {
+  color: #150202;
+  display: block;
+  border-bottom: 1px solid #E5E5E5;
+  padding-bottom: 5px;
+  font-size: 1.3em;
+}
+
+.ftr-grid ul li{
+	display:block;
+}
+
+.ftr-grid ul li:nth-child(1) {
+  margin-top: 1em;
+}
+
+.ftr-grid ul li a {
+  color: #180202;
+  padding: 3px 0;
+  display: block;
+  font-size:1em;
+}
+
+.ftr-grid ul li a:hover{
+	text-decoration:none;
+	color:#00a0dc;
+}
+
+.copywrite {
+	background-color: #852201;
+}
+
+.copywrite p {
+  color: #1a0202;
+  font-size: 0.9em;
+}
+
+.copywrite p a{
+	color:#120202;
+}
+
+.ftr-grid {
+  width: 50%;
+  float: left;
+  margin-bottom:2em;
+}

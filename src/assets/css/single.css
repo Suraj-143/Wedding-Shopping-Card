@@ -1,0 +1,655 @@
+/* Container & Background */
+.single-sec {
+    background-color: #fdfaf5; /* Light neutral background */
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+/* White card effect for the main row */
+/* .product-main-row {
+    display: flex;
+    align-items: flex-start;
+    margin-left: 20%;
+    margin-bottom: 2%;
+    gap: 11%;
+} */
+.product-main-row {
+    display: flex;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    align-items: flex-start;
+    margin: 16px auto; /* Centers the whole section */
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    max-width: 1200px; /* Keeps the page from stretching too wide */
+    gap: 8%;
+}
+/* Image Container */
+.image-viewer {
+    border: 1px solid #f1f1f1;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.main-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.main-img:hover {
+    transform: scale(1.05); /* Soft zoom effect */
+}
+
+/* Product Info Section */
+/* .single-right {
+    padding-left: 20px;
+} */
+
+/* .product-titles {
+    font-size: 100px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+} */
+.product-titles {
+    font-size: 32px; /* Professional heading size */
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+.id-badge {
+    display: inline-block;
+    color: #666;
+    padding-top: 4px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 1%;
+}
+
+/* Ratings */
+.rating-box {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.review-text {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Price Card */
+.price-card {
+    background: #fffcf5; /* Warm focus color */
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #ffe8cc;
+    /* margin-bottom: 30px; */
+    width: 55%;
+}
+
+.mrp-text {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 4px;
+}
+
+.selling-price {
+    font-size: 36px;
+    font-weight: 800;
+    color: #d32f2f; /* Premium red for price */
+    margin-bottom: 20px;
+}
+.quantity-price{
+    display: flex;
+    gap: 10px;
+    font-size: 36px;
+    font-weight: 800;
+    color: #d32f2f;
+    margin-bottom: 20px;
+}
+.quantity-price input{
+    display: block;
+  width: 25%;
+  text-align: center;
+}
+/* Add to Cart Button */
+.add-cart-btn {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    background-color: #222; /* High-end black button */
+    color: #fff !important;
+    padding: 16px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.add-cart-btn:hover {
+    background-color: #444;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Specifications Grid */
+.specs-list {
+    list-style: none;
+    padding: 20px 0;
+    margin: 20px 0;
+    border-top: 1px solid #eee;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.specs-list li {
+    font-size: 14px;
+    color: #444;
+}
+
+.specs-list strong {
+    color: #1a1a1a;
+}
+
+/* Description Section */
+/* .description-box {
+    margin-top: 30px;
+} */
+.description-box {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #f0f0f0;
+    width: 100%; /* Force it to use all available space */
+}
+.description-box h6 {
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    color: #1a1a1a;
+}
+
+/* .prod-desc {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+} */
+ .prod-desc {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+    text-align: justify; /* Makes long descriptions look clean */
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+/* Checkout */
+.cart-page-container {
+  background-color: #f9f9f9;
+  min-height: 100vh;
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cart-layout {
+  display: flex;
+  gap: 30px;
+}
+
+.cart-items-section { flex: 2; }
+.cart-summary-section { flex: 1; }
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-top: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-left: 20px;
+  padding-bottom: 10px;
+}
+
+/* Card Styling */
+.cart-card {
+  display: flex;
+  background: white;
+  border: 1px solid #eaeaec;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 15px;
+  position: relative;
+  transition: transform 0.2s;
+}
+
+.card-footer{
+    padding: 0%;
+      background-color: transparent !important;
+  border-top: none !important;
+}
+.cart-card-img img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.cart-card-details {
+  flex: 1;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0%;
+    background-color: transparent !important;
+  border-bottom: none !important;
+}
+
+.card-header h4 { margin: 0; font-size: 1.1rem; color: #282c3f; }
+
+.remove-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #9496a2;
+}
+
+.remove-btn:hover { color: #ff3f6c; }
+
+.price { font-weight: 700; font-size: 2.1rem; }
+
+.buy-btn {
+  background: white;
+  border: 1px solid #ff3f6c;
+  color: #ff3f6c;
+  padding: 5px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.buy-btn:hover { background: #ff3f6c; color: white; }
+
+/* Summary Box */
+.summary-box {
+  background: white;
+  padding: 20px;
+  border: 1px solid #eaeaec;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  color: #3e4152;
+}
+
+.total-row {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #282c3f;
+}
+
+.text-free { color: #03a685; font-weight: 600; }
+
+.place-order-btn {
+  display: table;
+  background: #ff3f6c;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 12px;
+  border-radius: 4px;
+}
+
+.place-order-btn:hover { background: #e8355d; }
+
+.active a span.glyphicon, .active a i {
+    color: #e01313; /* Or whatever your theme's primary color is */
+}
+
+/* Container to keep position relative */
+.dropdown-container {
+    cursor: pointer;
+    padding-bottom: 10px; /* Buffer for hover space */
+}
+
+/* The actual menu list */
+.custom-account-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #FFFBF2;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    min-width: 170px;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    z-index: 9999;
+    border-radius: 4px;
+}
+
+.custom-account-dropdown li {
+    display: block;
+    width: 100%;
+    margin: 0 !important; /* Reset theme margins */
+}
+
+.custom-account-dropdown li a {
+    display: block;
+    padding: 8px 15px;
+    color: #333 !important;
+    text-decoration: none;
+    font-size: 13px;
+    text-align: left;
+    transition: background 0.2s;
+}
+
+.custom-account-dropdown li a:hover {
+    background-color: #f7f7fc;
+    color: #3b7ddd !important; /* AdminKit blue */
+}
+
+.custom-account-dropdown li a span {
+    margin-right: 10px;
+    font-size: 12px;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background-color: #FFFBF2;
+    margin: 5px 0 !important;
+}
+
+
+.password-management-view {
+    background-color: #FFFBF2; /* AdminKit Background */
+    min-height: 69vh;
+    margin-top: 2%;
+}
+
+.auth-card-modern {
+    max-width: 450px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        margin-top: 1%;
+}
+
+.auth-header-title {
+    font-weight: 700;
+    color: #222e3c;
+    margin-bottom: 8px;
+}
+
+.auth-subtitle {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.secure-input-group {
+    margin-bottom: 20px;
+}
+
+.field-label-muted {
+    display: block;
+    font-weight: 600;
+    font-size: 85%;
+    color: #495057;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.custom-form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.custom-form-input:focus {
+    border-color: #8a2a2a; /* Primary Blue */
+    box-shadow: 0 0 0 3px rgba(59, 125, 221, 0.1);
+    outline: none;
+}
+
+.btn-action-primary {
+    width: 100%;
+    background-color: #8a2a2a;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-action-primary:hover {
+    background-color: #8a2a2a;
+}
+
+.btn-link-muted {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #6c757d;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.btn-link-muted:hover {
+    color: #3b7ddd;
+}
+
+
+
+
+
+/* 1. Base Page / Background Styling */
+.order-page {
+    /* Cream background and full height */
+    background-color: #FEFAF6; 
+    min-height: 38vh;  
+    font-family: 'Poppins', sans-serif; /* A clean sans-serif */
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+}
+
+
+
+/* Title Styling */
+.order-title {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #3C1E1E; /* Dark brownish-red for header */
+    margin-bottom: 2.5rem;
+}
+
+/* 2. Outer Card Container */
+.order-card {
+    max-width: 1000px;
+    /* margin: 0 auto; */
+    width: 100%;
+    background: #ffffff;
+    border-radius: 20px; /* Rounded corners for the main container */
+    padding: 2.5rem; /* Generous padding inside outer card */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05); /* Soft, expansive shadow */
+    border: 1px solid #f9f0f0; /* Very light reddish-brown border */
+}
+
+/* 3. Table Structure */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.order-table {
+    width: 100%;
+    border-collapse: separate; /* Required for specific row styling */
+    border-spacing: 0; /* Important for alignment */
+}
+
+/* Header Specifics */
+.order-table thead {
+    /* Strong red header from image */
+    background-color: #B22222; 
+}
+
+.order-table thead th {
+    color: #ffffff; /* White text on red */
+    font-weight: 600;
+    font-size: 1.4rem;
+    padding: 1.5rem 1rem;
+    text-align: center; /* Center headers */
+    border-bottom: none;
+}
+
+/* 4. The Data Row (The "Floating Card" look) */
+.order-table tbody td {
+    background-color: #ffffff;
+    color: #444444;
+    font-size: 1.4rem;
+    font-weight: 400;
+    padding: 1.5rem 1rem;
+    text-align: center; /* Center data */
+    
+    /* These properties create the floating-card look for the single row */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03); 
+    border-top: 1px solid #eee;
+    
+    /* Important for rounded row effect on individual cells */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Optional hover effect on row */
+.order-table tbody tr:hover td {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    transform: translateY(-2px);
+}
+
+/* 5. Special Styling for Specific Cells */
+.order-table tbody td:nth-child(2) {
+    color: #B22222; /* Specific red for amount */
+    font-weight: 600;
+}
+
+.order-table tbody td:nth-child(3) {
+    font-style: italic; /* Specific italics for payment method */
+    color: #555;
+}
+
+/* 6. Cancel Button Styling */
+.cancel-btn {
+    background-color: #E64C4C; /* Red cancel button */
+    color: white;
+    border: none;
+    padding: 0.6rem 1.8rem;
+    border-radius: 50px; /* Fully rounded pill shape */
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 4px 10px rgba(230, 76, 76, 0.2);
+}
+
+.cancel-btn:hover {
+    background-color: #CC3333; /* Darker red on hover */
+    transform: translateY(-1px);
+}
+
+.cancel-btn:active {
+    transform: translateY(0px);
+    box-shadow: 0 2px 5px rgba(230, 76, 76, 0.2);
+}
+
+.category-navbar{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin: 0%;
+    padding: 0%;
+}
+
+.nav-item{
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.nav-item.active {
+  color: #e65100;
+}
+.nav-item.active::after{
+    content: '';
+    position: absolute;
+    left: 0%;
+    bottom: -1px;
+    width: 100%;
+    height: 4px;
+    background-color: #e65100;
+}
+
+.nav-item:hover{
+    color: #e65100;
+}
+
+.user-icon{
+    font-size: 27px;        /* icon size */
+  width: 40px;            /* circle size */
+  height: 40px;
+  line-height: 38px;      /* center icon vertically */
+  text-align: center;     /* center horizontally */
+  border-radius: 50%;     /* 🔥 makes it round */
+  background-color: #e65100;
+  color: white;
+  display: inline-block;
+}
+
+.simpleCart_empty{
+    margin-left: 6px;
+}
